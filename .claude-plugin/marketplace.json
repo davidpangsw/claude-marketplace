@@ -1,0 +1,25 @@
+{
+  "name": "davidpangsw-claude-marketplace",
+  "displayName": "davidpangsw's Claude Marketplace",
+  "owner": { "name": "davidpangsw" },
+  "plugins": [
+    {
+      "name": "wiki",
+      "displayName": "Wiki",
+      "description": "Obsidian vault integration for context retrieval and project registration",
+      "source": { "source": "local", "path": "./plugins/wiki" }
+    },
+    {
+      "name": "sdlc",
+      "displayName": "SDLC",
+      "description": "Software development lifecycle workflow with phased develop and recursive task execution",
+      "source": { "source": "local", "path": "./plugins/sdlc" }
+    },
+    {
+      "name": "toolbox",
+      "displayName": "Toolbox",
+      "description": "Reusable prompt engineering patterns and utilities for Claude Code",
+      "source": { "source": "local", "path": "./plugins/toolbox" }
+    }
+  ]
+}

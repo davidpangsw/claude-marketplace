@@ -1,0 +1,6 @@
+{
+  "name": "toolbox",
+  "version": "1.0.0",
+  "description": "Reusable prompt engineering patterns and utilities for Claude Code",
+  "author": { "name": "davidpangsw" }
+}

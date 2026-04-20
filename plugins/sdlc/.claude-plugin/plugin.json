@@ -1,0 +1,6 @@
+{
+  "name": "sdlc",
+  "version": "1.0.0",
+  "description": "Software development lifecycle workflow with phased develop and recursive task execution",
+  "author": { "name": "davidpangsw" }
+}

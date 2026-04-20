@@ -1,0 +1,13 @@
+{
+  "name": "wiki",
+  "version": "1.0.0",
+  "description": "Obsidian vault integration for context retrieval and project registration",
+  "author": { "name": "davidpangsw" },
+  "userConfig": {
+    "vault": {
+      "type": "directory",
+      "title": "Obsidian Vault Path",
+      "description": "Default path to your Obsidian vault"
+    }
+  }
+}
